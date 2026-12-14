@@ -24,13 +24,11 @@ An SQL code for querrying sales performance
           order by Profits desc ;
 
 ## Compare monthly and quarterly revenue
-----Month-on-Month and QTR  high-performing product choose 1 to 12 for Jan to dec, and qtr1 = 1,2,3|qtr2=4,5,6|qtr3=7,8,9|qtr4=10,11,12
-          select 
-            product_name, sum(profit_ngn) as profit from sales_performance  
-          where 
-            (MONTH( order_Date) in (4,5,6)) And year(order_date) in (2025)
-          group by 
-          product_name order by 2 desc;
+(Month-on-Month and QTR  high-performing product choose 1 to 12 for Jan to dec, and qtr1 = 1,2,3|qtr2=4,5,6|qtr3=7,8,9|qtr4=10,11,12)
+         select region, sum(profit_ngn) As Profit
+FROM
+sales_performance where (month(order_date) in (12)) and year(order_date) in (2025)
+group by region order by profit desc;
 
 
 ## Project Files
