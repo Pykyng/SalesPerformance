@@ -36,5 +36,6 @@ An SQL code for querrying sales performance
 ## Project Files
 - Readme.me
 - Raw Data File
+- Cleaned Pivot Excel File
 
 
