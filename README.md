@@ -23,7 +23,8 @@ An SQL code for querrying sales performance
           group by category 
           order by Profits desc ;
 
-## Compare monthly and quarterly revenue (Month-on-Month and QTR  high-performing product choose 1 to 12 for Jan to dec, and qtr1 = 1,2,3|qtr2=4,5,6|qtr3=7,8,9|qtr4=10,11,12)
+## Compare monthly and quarterly revenue
+(Month-on-Month and QTR  high-performing product choose 1 to 12 for Jan to dec, and qtr1 = 1,2,3|qtr2=4,5,6|qtr3=7,8,9|qtr4=10,11,12)
 
           select  
             product_name, sum(profit_ngn) as profit 
