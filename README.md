@@ -25,11 +25,10 @@ An SQL code for querrying sales performance
 
 ## Compare monthly and quarterly revenue (Month-on-Month and QTR  high-performing product choose 1 to 12 for Jan to dec, and qtr1 = 1,2,3|qtr2=4,5,6|qtr3=7,8,9|qtr4=10,11,12)
 
-select region, sum(profit_ngn) As Profit
-From
-sales_performance where (month(order_date) in (12)) and year(order_date) in (2025)
-group by region order by profit desc;
-
+          select  
+            category, sum(profit_ngn) As Profits from sales_performance 
+          group by category 
+          order by Profits desc ;
 
 ## Project Files
 - Readme.me
