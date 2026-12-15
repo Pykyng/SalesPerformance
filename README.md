@@ -17,7 +17,7 @@ An SQL code for querrying sales performance
 |Excel|Data Cleaning, Creation of Pivot Table and Dashboard|
 |Author|Udosen Emmanuel|
 
-#ANALYSIS
+# ANALYSIS
 ## Best selling product SQL code
           select  
             category, sum(profit_ngn) As Profits from sales_performance 
