@@ -15,6 +15,7 @@ An SQL code for querrying sales performance
 |Github|Project Hosting|
 |MSSQL|Hosting DataBase and Running SQL Codes|
 |Excel|Data Cleaning, Creation of Pivot Table and Dashboard|
+|Author|U.V Emmanuel|
 
 #ANALYSIS
 ## Best selling product SQL code
@@ -37,5 +38,7 @@ An SQL code for querrying sales performance
 - Readme.me
 - Raw Data File
 - Cleaned Pivot Excel File
+
+
 
 
